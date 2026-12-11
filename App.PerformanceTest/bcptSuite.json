@@ -1,0 +1,100 @@
+{
+    "code": "CertPerf",
+    "description": "Certification Session Management",
+    "durationInMinutes": 5,
+    "defaultMinimumUserDelayInMilliSeconds": 120,
+    "oneDayCorrespondsToInMinutes": 10,
+    "tag": "CertPerf",
+    "bcptSuiteLines": [
+        {
+            "codeunitID": 50243,
+            "numberOfSessions": 1,
+            "description": "Create certification",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 5,
+            "delayType": "Fixed",
+            "runInForeground": false
+        },
+        {
+            "codeunitID": 50245,
+            "numberOfSessions": 2,
+            "description": "Create session",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 5,
+            "delayType": "Fixed",
+            "runInForeground": false
+        },
+        {
+            "codeunitID": 50246,
+            "numberOfSessions": 1,
+            "description": "Create session bulk",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 10,
+            "delayType": "Fixed",
+            "runInForeground": false
+        },
+        {
+            "codeunitID": 50247,
+            "numberOfSessions": 1,
+            "description": "Capture results",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 5,
+            "delayType": "Fixed",
+            "runInForeground": false
+        },
+        {
+            "codeunitID": 50248,
+            "numberOfSessions": 2,
+            "description": "Post session",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 5,
+            "delayType": "Fixed",
+            "runInForeground": false
+        },
+        {
+            "codeunitID": 50249,
+            "numberOfSessions": 1,
+            "description": "Post session bulk",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 10,
+            "delayType": "Fixed",
+            "runInForeground": false
+        },
+        {
+            "codeunitID": 50251,
+            "numberOfSessions": 1,
+            "description": "Post session validation failure",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 10,
+            "delayType": "Fixed",
+            "runInForeground": false
+        },
+        {
+            "codeunitID": 50250,
+            "numberOfSessions": 1,
+            "description": "Candidate history query",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 5,
+            "delayType": "Fixed",
+            "runInForeground": false
+        },
+        {
+            "codeunitID": 50252,
+            "numberOfSessions": 3,
+            "description": "Session contention",
+            "minimumUserDelay": 100,
+            "maximumUserDelay": 1000,
+            "delayBetweenIterations": 2,
+            "delayType": "Fixed",
+            "runInForeground": false
+        }
+    ]
+}

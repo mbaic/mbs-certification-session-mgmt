@@ -1,0 +1,20 @@
+{
+  "folders": [
+    {
+      "path": "App"
+    },
+    {
+      "path": "App.Test"
+    },
+    {
+      "path": "App.Dataset"
+    },
+    {
+      "path": "App.PerformanceTest"
+    },
+    {
+      "path": ".AL-Go"
+    }
+  ],
+  "settings": {}
+}

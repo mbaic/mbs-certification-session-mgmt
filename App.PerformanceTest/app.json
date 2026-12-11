@@ -1,0 +1,57 @@
+{
+  "id": "1c72006e-9e74-4a3c-ab54-e02d2387a824",
+  "name": "MBS Certification Session Management Performance Test",
+  "publisher": "MBS",
+  "version": "28.0.0.0",
+  "brief": "Performance Toolkit scenarios for MBS Certification Session Management",
+  "description": "This extension provides tests that simulate certification session business processes for the Business Central Performance Toolkit.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "75f1590f-55c5-4501-ae63-bada5534e852",
+      "publisher": "Microsoft",
+      "name": "Performance Toolkit",
+      "version": "28.0.0.0"
+    },
+    {
+      "id": "5d86850b-0d76-4eca-bd7b-951ad998e997",
+      "publisher": "Microsoft",
+      "name": "Tests-TestLibraries",
+      "version": "28.0.0.0"
+    },
+    {
+      "id": "946550e7-0855-4cc2-b37c-338b98ef4fb7",
+      "name": "MBS Certification Session Management",
+      "publisher": "MBS",
+      "version": "28.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "28.0.0.0",
+  "application": "28.0.0.0",
+  "runtime": "17.0",
+  "target": "Cloud",
+  "idRanges": [
+    {
+      "from": 50200,
+      "to": 50299
+    }
+  ],
+  "suppressWarnings": [
+    "AL0749"
+  ],
+  "features": [
+    "TranslationFile",
+    "GenerateCaptions",
+    "NoPromotedActionProperties"
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  }
+}
